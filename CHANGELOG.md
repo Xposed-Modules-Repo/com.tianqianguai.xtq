@@ -1,5 +1,18 @@
 # Changelog
 
+## 12.48.0-prod.01（versionCode 80）
+
+- 适配 X 12.48.0-prod.01。<br>
+  Supports X 12.48.0-prod.01.
+- 历史数据暂时读取失败时，保留已有记录。<br>
+  Keep existing history when a read temporarily fails.
+- 修复旧设置草稿覆盖新值的问题，保存失败时可以重试。<br>
+  Prevent older drafts from overwriting newer settings and allow failed saves to be retried.
+- 清理未完整下载的文件，保留原图格式和相对下载目录。<br>
+  Clean up incomplete downloads and preserve original image formats and relative download folders.
+- 修复部分外语帖的语言判断和自动翻译重试。<br>
+  Fix language detection and translation retries for some posts.
+
 ## 12.46.1-prod.01（versionCode 79）
 
 - 适配 X 12.46.1-prod.01。<br>
