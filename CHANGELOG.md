@@ -1,5 +1,12 @@
 # Changelog
 
+## 12.48.1-prod.01（versionCode 81）
+
+- 适配 X 12.48.1-prod.01。<br>
+  Supports X 12.48.1-prod.01.
+- 修复 X 版本识别完成后自动翻译停止的问题。<br>
+  Fix automatic translation stopping once the X version is resolved.
+
 ## 12.48.0-prod.01（versionCode 80）
 
 - 适配 X 12.48.0-prod.01。<br>

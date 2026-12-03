@@ -19,24 +19,18 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is meaningful encouragement!
 </p>
 
-当前公开版本：`12.48.0-prod.01`（versionCode 80）。<br>
-Current public release: `12.48.0-prod.01` (versionCode 80).
+当前公开版本：`12.48.1-prod.01`（versionCode 81）。<br>
+Current public release: `12.48.1-prod.01` (versionCode 81).
 
-主要适配版本：X `12.48.0-prod.01`（`312480001`）。<br>
-Primary supported X version: `12.48.0-prod.01` (`312480001`).
+主要适配版本：X `12.48.1-prod.01`（`312481001`）。<br>
+Primary supported X version: `12.48.1-prod.01` (`312481001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.48.0-prod.01。<br>
-  Supports X 12.48.0-prod.01.
-- 历史数据暂时读取失败时，保留已有记录。<br>
-  Keep existing history when a read temporarily fails.
-- 修复旧设置草稿覆盖新值的问题，保存失败时可以重试。<br>
-  Prevent older drafts from overwriting newer settings and allow failed saves to be retried.
-- 清理未完整下载的文件，保留原图格式和相对下载目录。<br>
-  Clean up incomplete downloads and preserve original image formats and relative download folders.
-- 修复部分外语帖的语言判断和自动翻译重试。<br>
-  Fix language detection and translation retries for some posts.
+- 适配 X 12.48.1-prod.01。<br>
+  Supports X 12.48.1-prod.01.
+- 修复 X 版本识别完成后自动翻译停止的问题。<br>
+  Fix automatic translation stopping once the X version is resolved.
 
 ## 功能 / Features
 
@@ -95,8 +89,8 @@ To sync the theme for the first time, open XTQ Settings and then return to X.
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.48.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.48.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.48.1-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.48.1-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.
