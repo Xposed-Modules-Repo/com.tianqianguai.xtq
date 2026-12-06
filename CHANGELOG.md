@@ -1,5 +1,14 @@
 # Changelog
 
+## 12.49.0-prod.01（versionCode 82）
+
+- 适配 X 12.49.0-prod.01。<br>
+  Supports X 12.49.0-prod.01.
+- 修复首次从浏览历史打开帖子时，侧栏仍遮住详情的问题。<br>
+  Fixed the sidebar covering post details on the first open from Browsing History.
+- 恢复全屏播放器中由 XTQ 接管的「下载视频」入口。<br>
+  Restored the XTQ Download Video action in the full-screen player.
+
 ## 12.48.1-prod.01（versionCode 81）
 
 - 适配 X 12.48.1-prod.01。<br>
