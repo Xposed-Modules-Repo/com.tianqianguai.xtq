@@ -19,20 +19,16 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is meaningful encouragement!
 </p>
 
-当前公开版本：`12.49.0-prod.01`（versionCode 82）。<br>
-Current public release: `12.49.0-prod.01` (versionCode 82).
+当前公开版本：`12.50.0-prod.01`（versionCode 83）。<br>
+Current public release: `12.50.0-prod.01` (versionCode 83).
 
-主要适配版本：X `12.49.0-prod.01`（`312490001`）。<br>
-Primary supported X version: `12.49.0-prod.01` (`312490001`).
+主要适配版本：X `12.50.0-prod.01`（`312500001`）。<br>
+Primary supported X version: `12.50.0-prod.01` (`312500001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.49.0-prod.01。<br>
-  Supports X 12.49.0-prod.01.
-- 修复首次从浏览历史打开帖子时，侧栏仍遮住详情的问题。<br>
-  Fixed the sidebar covering post details on the first open from Browsing History.
-- 恢复全屏播放器中由 XTQ 接管的「下载视频」入口。<br>
-  Restored the XTQ Download Video action in the full-screen player.
+- 适配 X 12.50.0-prod.01。<br>
+  Supports X 12.50.0-prod.01.
 
 ## 功能 / Features
 
@@ -91,8 +87,8 @@ To sync the theme for the first time, open XTQ Settings and then return to X.
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.49.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.49.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.50.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.50.0-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.

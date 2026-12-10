@@ -1,5 +1,10 @@
 # Changelog
 
+## 12.50.0-prod.01（versionCode 83）
+
+- 适配 X 12.50.0-prod.01。<br>
+  Supports X 12.50.0-prod.01.
+
 ## 12.49.0-prod.01（versionCode 82）
 
 - 适配 X 12.49.0-prod.01。<br>
