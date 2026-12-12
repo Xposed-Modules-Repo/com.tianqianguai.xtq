@@ -19,16 +19,22 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is meaningful encouragement!
 </p>
 
-当前公开版本：`12.50.0-prod.01`（versionCode 83）。<br>
-Current public release: `12.50.0-prod.01` (versionCode 83).
+当前公开版本：`12.51.0-prod.01`（versionCode 84）。<br>
+Current public release: `12.51.0-prod.01` (versionCode 84).
 
-主要适配版本：X `12.50.0-prod.01`（`312500001`）。<br>
-Primary supported X version: `12.50.0-prod.01` (`312500001`).
+主要适配版本：X `12.51.0-prod.01`（`312510001`）。<br>
+Primary supported X version: `12.51.0-prod.01` (`312510001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.50.0-prod.01。<br>
-  Supports X 12.50.0-prod.01.
+- 适配 X 12.51.0-prod.01，保留 X 12.48 起的适配，移除更早版本的专用兼容逻辑。<br>
+  Updated for X 12.51.0-prod.01. Version-specific support now starts at X 12.48.
+- 扩展浏览历史、翻译、媒体下载和播放等功能的动态适配，减少 X 更新后因内部名称变化造成的失效。<br>
+  Expanded automatic compatibility checks for browsing history, translation, media downloads and playback when X renames internal components.
+- 修复译文下方原文多出附件短链接、同名图片同时保存时冲突，以及部分设备主题同步失败的问题。<br>
+  Fixed extra media links below translations, filename conflicts during simultaneous image saves, and theme sync failures on some devices.
+- 更新设置页和诊断分享。在 X 12.49 上新增平板首页换位、隐藏热点和保持话题暂停选项。<br>
+  Updated settings and diagnostic sharing. On X 12.49, you can swap tablet Home columns, hide trends and keep topics paused.
 
 ## 功能 / Features
 
@@ -59,8 +65,10 @@ Primary supported X version: `12.50.0-prod.01` (`312500001`).
 To sync the theme for the first time, open XTQ Settings and then return to X.
 - **桌面图标**：可选隐藏 XTQ 的系统桌面图标；仍可从 LSPosed 模块管理中打开 XTQ 设置，默认显示。<br>
   **Launcher icon**: Optionally hides the XTQ icon from the system launcher; XTQ settings remain available from the LSPosed module manager, and the icon is shown by default.
-- **动态适配与兼容性回退**：功能开关、媒体字段、帖子和作者读取支持经过校验的动态识别与缓存回退；不匹配时保留 X 原生行为。此能力不代表所有功能或未来 X 版本均能自动兼容。<br>
-  **Dynamic adaptation and fallback**: Validated discovery and cached fallback for feature switches, media fields, and post/author readers; unmatched targets preserve X's native behavior. This does not guarantee automatic compatibility for every feature or future X version.
+- **动态适配**：浏览历史、翻译、图库、视频下载、播放及过滤等功能可在本机重新定位部分组件并缓存结果。X 改变功能逻辑时仍可能需要更新 XTQ。<br>
+  **Dynamic compatibility**: XTQ can locate and cache components for history, translation, the gallery, video downloads, playback and filtering on your device. Changes to X behavior may still require an XTQ update.
+- **平板与话题**：X 12.49 可调整平板首页栏位、隐藏热点或保持已暂停的话题。<br>
+  **Tablet and topics**: On X 12.49 you can swap tablet Home columns, hide trends or keep topics paused.
 - **配置迁移**：支持 JSON 设置导入与导出，不导出浏览历史。<br>
   **Settings transfer**: Imports and exports settings as JSON without browsing history.
 - **下载命名**：提供账号名、昵称、用户 ID、帖子 ID 及时间戳等命名格式，也支持“账号名_时间戳”和自定义模板；单媒体不加多余序号，多媒体保留序号。<br>
@@ -87,8 +95,8 @@ To sync the theme for the first time, open XTQ Settings and then return to X.
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.50.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.50.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.51.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.51.0-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.

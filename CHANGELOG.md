@@ -1,5 +1,16 @@
 # Changelog
 
+## 12.51.0-prod.01（versionCode 84）
+
+- 适配 X 12.51.0-prod.01，保留 X 12.48 起的适配，移除更早版本的专用兼容逻辑。<br>
+  Updated for X 12.51.0-prod.01. Version-specific support now starts at X 12.48.
+- 扩展浏览历史、翻译、媒体下载和播放等功能的动态适配，减少 X 更新后因内部名称变化造成的失效。<br>
+  Expanded automatic compatibility checks for browsing history, translation, media downloads and playback when X renames internal components.
+- 修复译文下方原文多出附件短链接、同名图片同时保存时冲突，以及部分设备主题同步失败的问题。<br>
+  Fixed extra media links below translations, filename conflicts during simultaneous image saves, and theme sync failures on some devices.
+- 更新设置页和诊断分享。在 X 12.49 上新增平板首页换位、隐藏热点和保持话题暂停选项。<br>
+  Updated settings and diagnostic sharing. On X 12.49, you can swap tablet Home columns, hide trends and keep topics paused.
+
 ## 12.50.0-prod.01（versionCode 83）
 
 - 适配 X 12.50.0-prod.01。<br>
