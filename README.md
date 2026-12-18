@@ -15,26 +15,32 @@
   <a href="https://t.me/zhongjitianqianguai3"><img src="https://img.shields.io/badge/Telegram-Release_Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="软件发布频道 / Release Channel"></a>
 </p>
 <p align="center">
-你的 Star 是我持续适配和更新 XTQ 的最大动力。每一颗 Star 都是对我的鼓励！<br>
-Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is meaningful encouragement!
+你的 Star 是我持续适配和更新 XTQ 的最大动力。每一颗 Star 都对我至关重要！<br>
+Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.51.0-prod.01`（versionCode 84）。<br>
-Current public release: `12.51.0-prod.01` (versionCode 84).
+当前公开版本：`12.52.0-prod.01`（versionCode 85）。<br>
+Current public release: `12.52.0-prod.01` (versionCode 85).
 
-主要适配版本：X `12.51.0-prod.01`（`312510001`）。<br>
-Primary supported X version: `12.51.0-prod.01` (`312510001`).
+主要适配版本：X `12.52.0-prod.01`（`312520001`）。<br>
+Primary supported X version: `12.52.0-prod.01` (`312520001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.51.0-prod.01，保留 X 12.48 起的适配，移除更早版本的专用兼容逻辑。<br>
-  Updated for X 12.51.0-prod.01. Version-specific support now starts at X 12.48.
-- 扩展浏览历史、翻译、媒体下载和播放等功能的动态适配，减少 X 更新后因内部名称变化造成的失效。<br>
-  Expanded automatic compatibility checks for browsing history, translation, media downloads and playback when X renames internal components.
-- 修复译文下方原文多出附件短链接、同名图片同时保存时冲突，以及部分设备主题同步失败的问题。<br>
-  Fixed extra media links below translations, filename conflicts during simultaneous image saves, and theme sync failures on some devices.
-- 更新设置页和诊断分享。在 X 12.49 上新增平板首页换位、隐藏热点和保持话题暂停选项。<br>
-  Updated settings and diagnostic sharing. On X 12.49, you can swap tablet Home columns, hide trends and keep topics paused.
+- 适配 X 12.52.0-prod.01。<br>
+  Supports X 12.52.0-prod.01.
+- 修复浏览历史入口和返回定位。<br>
+  Fixed browsing history access and return navigation.
+- 修复自动翻译及原文/译文选择保留。<br>
+  Fixed automatic translation and retention of original/translated text choices.
+- 恢复视频下载和 GIF 保存入口，修复停止自动连播。<br>
+  Restored video downloads and GIF saving, and fixed stopping auto-play.
+- 修复广告（Ad）过滤不生效的问题。<br>
+  Fixed ad filtering not working.
+- 修复个人主页关注推荐过滤和 X 主题同步。<br>
+  Fixed profile follow suggestions filtering and X theme syncing.
+- 移除平板专用布局和侧栏过滤设置。<br>
+  Removed tablet-specific layout and sidebar filtering settings.
 
 ## 功能 / Features
 
@@ -48,10 +54,10 @@ Primary supported X version: `12.51.0-prod.01` (`312510001`).
   **Broadcast replay downloads**: When XTQ handles video downloads, saves ended broadcasts with continuous unencrypted MPEG-TS replays as `.ts` files.
 - **原生翻译增强**：复用 X 原生翻译自动处理符合条件的短帖和回复，在自动翻译结果中保留原文；目标语言默认跟随 X，也可明确选择固定语言。空正文会跳过，待处理内容会及时刷新，手动翻译路径保持不变。<br>
   **Native translation enhancements**: Reuses X's native translation flow to automatically translate eligible short posts and replies while preserving the original text; the target follows X by default or can be set explicitly. Empty bodies are skipped and pending work is refreshed promptly; manual translation remains unchanged.
-- **译文复用**：在同次 X 运行中，复用同帖、同正文、同目标语言已完成的自动译文；已完成结果可直接用于重建后的页面。正文或目标语言变化时分别处理，手动显示原文仍然有效。<br>
-  **Translation reuse**: During the same X process, completed automatic translations can be reused for the same post, text and target language after page recreation. Changed text or target languages are handled separately, and manual original-text display remains available.
-- **内容过滤**：隐藏推广内容、推广用户、视频轮播、资料推荐和横幅；广告帖子过滤覆盖帖子详情中的嵌套模块。<br>
-  **Content filtering**: Hides promoted content, promoted users, video carousels, profile recommendations, and banners; promoted-post filtering also covers nested modules in post details.
+- **译文复用**：在同次 X 运行中，复用同帖、同正文、同目标语言已完成的自动译文；已完成结果可直接用于重建后的页面。正文或目标语言变化时分别处理，并保留逐帖原文或译文选择。<br>
+  **Translation reuse**: During the same X process, completed automatic translations can be reused for the same post, text and target language after page recreation. Changed text or target languages are handled separately, and each post's original or translated text choice is retained.
+- **内容过滤**：隐藏推广内容、推广用户、视频轮播、个人主页关注推荐和横幅；广告帖子过滤覆盖帖子详情中的嵌套模块。<br>
+  **Content filtering**: Hides promoted content, promoted users, video carousels, follow suggestions on profiles, and banners; promoted-post filtering also covers nested modules in post details.
 - **视频播放控制**：可选关闭视频播放结束后自动进入下一个视频；该选项与帖子内横向轮播独立，仍可手动切换，默认关闭。<br>
   **Video playback control**: Optionally stops automatic movement to the next video after playback; this is independent of the in-post horizontal carousel, and videos remain switchable manually. It is off by default.
 - **媒体显示选项**：提供敏感媒体显示和高质量视频选项；高清播放优先选择可用的高码率直连源，不改变 X 画质菜单中的“自动”选项文字。<br>
@@ -61,14 +67,14 @@ Primary supported X version: `12.51.0-prod.01` (`312510001`).
 - **界面主题**：可选让 XTQ 设置页与浏览历史跟随 X 当前深浅色外观，即使 X 与系统外观不同也跟随 X；默认关闭，关闭后继续跟随系统。<br>
   **Theme appearance**: XTQ Settings and browsing history can optionally follow the active light/dark appearance selected in X, even when it differs from the system. Off by default; when off, they continue to follow the system.
 
-首次使用主题同步时，请打开 XTQ 设置，再返回 X。<br>
-To sync the theme for the first time, open XTQ Settings and then return to X.
+首次使用主题同步时，先打开 X，再打开 XTQ 设置；如外观尚未刷新，可返回 X 后再次打开 XTQ 设置。<br>
+To sync the theme for the first time, open X and then XTQ Settings. If the appearance has not refreshed yet, return to X and reopen XTQ Settings.
 - **桌面图标**：可选隐藏 XTQ 的系统桌面图标；仍可从 LSPosed 模块管理中打开 XTQ 设置，默认显示。<br>
   **Launcher icon**: Optionally hides the XTQ icon from the system launcher; XTQ settings remain available from the LSPosed module manager, and the icon is shown by default.
 - **动态适配**：浏览历史、翻译、图库、视频下载、播放及过滤等功能可在本机重新定位部分组件并缓存结果。X 改变功能逻辑时仍可能需要更新 XTQ。<br>
   **Dynamic compatibility**: XTQ can locate and cache components for history, translation, the gallery, video downloads, playback and filtering on your device. Changes to X behavior may still require an XTQ update.
-- **平板与话题**：X 12.49 可调整平板首页栏位、隐藏热点或保持已暂停的话题。<br>
-  **Tablet and topics**: On X 12.49 you can swap tablet Home columns, hide trends or keep topics paused.
+- **持续暂停话题**：在受支持的 X 版本中保留你选择暂停的话题，直到你在 X 内取消选择。<br>
+  **Keep topics paused**: Retains your selected paused topics on supported X versions until you unpause them in X.
 - **配置迁移**：支持 JSON 设置导入与导出，不导出浏览历史。<br>
   **Settings transfer**: Imports and exports settings as JSON without browsing history.
 - **下载命名**：提供账号名、昵称、用户 ID、帖子 ID 及时间戳等命名格式，也支持“账号名_时间戳”和自定义模板；单媒体不加多余序号，多媒体保留序号。<br>
@@ -95,12 +101,12 @@ To sync the theme for the first time, open XTQ Settings and then return to X.
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.51.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.51.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.52.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.52.0-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.
 
-你的 Star 是我持续适配和更新 XTQ 的最大动力。每一颗 Star 都是对我的鼓励！<br>
-Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is meaningful encouragement!
+你的 Star 是我持续适配和更新 XTQ 的最大动力。每一颗 Star 都对我至关重要！<br>
+Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 https://github.com/Xposed-Modules-Repo/com.tianqianguai.xtq

@@ -1,5 +1,22 @@
 # Changelog
 
+## 12.52.0-prod.01（versionCode 85）
+
+- 适配 X 12.52.0-prod.01。<br>
+  Supports X 12.52.0-prod.01.
+- 修复浏览历史入口和返回定位。<br>
+  Fixed browsing history access and return navigation.
+- 修复自动翻译及原文/译文选择保留。<br>
+  Fixed automatic translation and retention of original/translated text choices.
+- 恢复视频下载和 GIF 保存入口，修复停止自动连播。<br>
+  Restored video downloads and GIF saving, and fixed stopping auto-play.
+- 修复广告（Ad）过滤不生效的问题。<br>
+  Fixed ad filtering not working.
+- 修复个人主页关注推荐过滤和 X 主题同步。<br>
+  Fixed profile follow suggestions filtering and X theme syncing.
+- 移除平板专用布局和侧栏过滤设置。<br>
+  Removed tablet-specific layout and sidebar filtering settings.
+
 ## 12.51.0-prod.01（versionCode 84）
 
 - 适配 X 12.51.0-prod.01，保留 X 12.48 起的适配，移除更早版本的专用兼容逻辑。<br>
