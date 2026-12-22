@@ -1,6 +1,16 @@
 # Changelog
 
-## 12.53.0-prod.01（versionCode 86）
+## 12.53.0-prod.01（versionCode 87）
+
+- 修复部分 X 12.53 安装包中，侧栏缺少“浏览历史”入口的问题。<br>
+  Fixed a missing Browsing history shortcut in the sidebar on some builds of X 12.53.
+- 改进 X 启动时的版本识别，避免同一版本因安装来源不同而选错适配方案。<br>
+  XTQ now identifies the X version more reliably at startup, even when the same version comes from different sources.
+
+XTQ 87 替代已撤回的 86 版，已安装 86 版的用户可直接覆盖更新。<br>
+XTQ 87 replaces the withdrawn 86 release. You can update directly from version 86.
+
+## 12.53.0-prod.01（versionCode 86，已撤回 / Withdrawn）
 
 - 适配 X 12.53.0-prod.01，恢复浏览历史入口、自动翻译、视频下载和首页刷新控制。<br>
   Updated for X 12.53.0-prod.01, restoring the browsing history shortcut, automatic translation, video downloads and Home refresh controls.

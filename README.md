@@ -19,26 +19,21 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.53.0-prod.01`（versionCode 86）。<br>
-Current public release: `12.53.0-prod.01` (versionCode 86).
+当前公开版本：`12.53.0-prod.01`（versionCode 87）。<br>
+Current public release: `12.53.0-prod.01` (versionCode 87).
 
 主要适配版本：X `12.53.0-prod.01`（`312530001`）。<br>
 Primary supported X version: `12.53.0-prod.01` (`312530001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.53.0-prod.01，恢复浏览历史入口、自动翻译、视频下载和首页刷新控制。<br>
-  Updated for X 12.53.0-prod.01, restoring the browsing history shortcut, automatic translation, video downloads and Home refresh controls.
-- 修复再次打开长帖时，浏览历史中的完整正文可能被短预览覆盖的问题。<br>
-  Fixed an issue where reopening a long post could replace its full text in browsing history with a short preview.
-- 优化图库加载，减少打开图片和切换多图时的卡顿。<br>
-  Reduced stutter when opening images and swiping through a gallery.
-- 切换翻译目标语言后，排队中的翻译会按新选择处理。<br>
-  Queued translations now use the newly selected target language.
-- 改进诊断日志补传，解决部分设备上 XTQ 只能导出旧记录的问题。<br>
-  Improved log recovery on devices where XTQ could only export older records.
-- 若 X 未响应，可导出已有记录，或打开 X 后返回 XTQ 自动重试。<br>
-  If X does not respond, share saved logs or open X and return to XTQ to retry automatically.
+- 修复部分 X 12.53 安装包中，侧栏缺少“浏览历史”入口的问题。<br>
+  Fixed a missing Browsing history shortcut in the sidebar on some builds of X 12.53.
+- 改进 X 启动时的版本识别，避免同一版本因安装来源不同而选错适配方案。<br>
+  XTQ now identifies the X version more reliably at startup, even when the same version comes from different sources.
+
+XTQ 87 替代已撤回的 86 版，已安装 86 版的用户可直接覆盖更新。<br>
+XTQ 87 replaces the withdrawn 86 release. You can update directly from version 86.
 
 ## 功能 / Features
 

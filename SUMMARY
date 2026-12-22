@@ -1,2 +1,2 @@
-XTQ 86 适配 X 12.53，修复长帖历史记录，优化图库加载、翻译和诊断日志补传。
-XTQ 86 supports X 12.53, preserves long posts in browsing history and improves gallery loading, translation and log recovery.
+XTQ 87 修复部分 X 12.53 安装包中侧栏缺少浏览历史入口的问题。
+XTQ 87 restores the Browsing history shortcut in the sidebar on affected builds of X 12.53.
