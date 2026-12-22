@@ -19,28 +19,26 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.52.0-prod.01`（versionCode 85）。<br>
-Current public release: `12.52.0-prod.01` (versionCode 85).
+当前公开版本：`12.53.0-prod.01`（versionCode 86）。<br>
+Current public release: `12.53.0-prod.01` (versionCode 86).
 
-主要适配版本：X `12.52.0-prod.01`（`312520001`）。<br>
-Primary supported X version: `12.52.0-prod.01` (`312520001`).
+主要适配版本：X `12.53.0-prod.01`（`312530001`）。<br>
+Primary supported X version: `12.53.0-prod.01` (`312530001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.52.0-prod.01。<br>
-  Supports X 12.52.0-prod.01.
-- 修复浏览历史入口和返回定位。<br>
-  Fixed browsing history access and return navigation.
-- 修复自动翻译及原文/译文选择保留。<br>
-  Fixed automatic translation and retention of original/translated text choices.
-- 恢复视频下载和 GIF 保存入口，修复停止自动连播。<br>
-  Restored video downloads and GIF saving, and fixed stopping auto-play.
-- 修复广告（Ad）过滤不生效的问题。<br>
-  Fixed ad filtering not working.
-- 修复个人主页关注推荐过滤和 X 主题同步。<br>
-  Fixed profile follow suggestions filtering and X theme syncing.
-- 移除平板专用布局和侧栏过滤设置。<br>
-  Removed tablet-specific layout and sidebar filtering settings.
+- 适配 X 12.53.0-prod.01，恢复浏览历史入口、自动翻译、视频下载和首页刷新控制。<br>
+  Updated for X 12.53.0-prod.01, restoring the browsing history shortcut, automatic translation, video downloads and Home refresh controls.
+- 修复再次打开长帖时，浏览历史中的完整正文可能被短预览覆盖的问题。<br>
+  Fixed an issue where reopening a long post could replace its full text in browsing history with a short preview.
+- 优化图库加载，减少打开图片和切换多图时的卡顿。<br>
+  Reduced stutter when opening images and swiping through a gallery.
+- 切换翻译目标语言后，排队中的翻译会按新选择处理。<br>
+  Queued translations now use the newly selected target language.
+- 改进诊断日志补传，解决部分设备上 XTQ 只能导出旧记录的问题。<br>
+  Improved log recovery on devices where XTQ could only export older records.
+- 若 X 未响应，可导出已有记录，或打开 X 后返回 XTQ 自动重试。<br>
+  If X does not respond, share saved logs or open X and return to XTQ to retry automatically.
 
 ## 功能 / Features
 
@@ -96,13 +94,13 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
 
 - **模块界面语言与版本**：可选择跟随系统、简体中文或 English；设置页同时显示 XTQ 与 X 版本，语言选择会保存。<br>
   **App language and version**: Choose system default, Simplified Chinese or English; Settings shows both XTQ and X versions and retains your language choice.
-- **排查文件分享**：将完整排查信息作为文本文件附件分享，并标注当前安装版本、导出时间、日志会话与记录完整性，准备时显示进度提示。<br>
-  **Troubleshooting files**: Shares a complete text-file attachment labeled with installed versions, export time, log sessions and completeness, with feedback while preparing the file.
+- **排查文件分享**：在 XTQ 设置中点“分享排查信息”，可将诊断日志导出为文本附件。报告会说明本次是否收到 X 的回应。没有已保存的记录时，XTQ 会提示如何重试。<br>
+  **Sharing diagnostics**: Tap “Share info” in XTQ Settings to export logs as a text attachment. The report indicates whether X responded. If no logs are available, XTQ explains how to retry.
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.52.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.52.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.53.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.53.0-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.
