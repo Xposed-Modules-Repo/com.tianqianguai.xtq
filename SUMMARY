@@ -1,2 +1,2 @@
-XTQ 87 修复部分 X 12.53 安装包中侧栏缺少浏览历史入口的问题。
-XTQ 87 restores the Browsing history shortcut in the sidebar on affected builds of X 12.53.
+XTQ 88 适配 X 12.54.1，新增 GIF 自动转换，修复退出图库后保存按钮残留的问题。
+XTQ 88 supports X 12.54.1, adds automatic GIF conversion and fixes a lingering gallery save button.

@@ -19,38 +19,44 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.53.0-prod.01`（versionCode 87）。<br>
-Current public release: `12.53.0-prod.01` (versionCode 87).
+当前公开版本：`12.54.1-prod.01`（versionCode 88）。<br>
+Current public release: `12.54.1-prod.01` (versionCode 88).
 
-主要适配版本：X `12.53.0-prod.01`（`312530001`）。<br>
-Primary supported X version: `12.53.0-prod.01` (`312530001`).
+主要适配版本：X `12.54.1-prod.01`（`312541001`）。<br>
+Primary supported X version: `12.54.1-prod.01` (`312541001`).
 
 ## 本版更新 / This release
 
-- 修复部分 X 12.53 安装包中，侧栏缺少“浏览历史”入口的问题。<br>
-  Fixed a missing Browsing history shortcut in the sidebar on some builds of X 12.53.
-- 改进 X 启动时的版本识别，避免同一版本因安装来源不同而选错适配方案。<br>
-  XTQ now identifies the X version more reliably at startup, even when the same version comes from different sources.
+- 适配 X 12.54.1-prod.01，恢复浏览历史、自动翻译、媒体下载和广告过滤等功能。<br>
+  Updated XTQ for X 12.54.1-prod.01, restoring browsing history, automatic translation, media downloads and ad filtering.
+- 新增 GIF 自动转换。由 XTQ 下载时，X 明确标为 GIF 的 MP4 动图会自动保存为循环播放的 .gif 文件，无需额外设置。<br>
+  XTQ now automatically converts MP4 animations marked as GIFs by X into looping .gif files. No extra setup is needed.
+- 普通视频和无法确认类型的媒体保留原格式。转换失败时保留 MP4。<br>
+  Regular videos and media of unknown type keep their original format. If conversion fails, XTQ keeps the MP4.
+- 修复退出图库后“保存原图”按钮可能留在其他页面的问题。<br>
+  Fixed an issue where the Save original button could remain on screen after leaving the gallery.
 
-XTQ 87 替代已撤回的 86 版，已安装 86 版的用户可直接覆盖更新。<br>
-XTQ 87 replaces the withdrawn 86 release. You can update directly from version 86.
+已知问题：复制或分享的 X 链接仍可能带有部分参数。<br>
+Known issue: Some parameters may remain in X links you copy or share.
 
 ## 功能 / Features
 
 - **浏览历史**：在 X 内注入的侧边栏浏览历史，仅记录用户明确打开的帖子、视频或 GIF；不会记录滚动曝光、自动播放或仅查看图片。历史仅保留在本机并保持私密，支持全文搜索、重新打开记录和清空历史，不上传任何数据；列表按可见内容加载，减少打开等待。旧版截断记录需再次浏览后补全正文。<br>
   **Browsing history**: Injected inside X's sidebar, local browsing history records only posts, videos, or GIFs that the user explicitly opens; it does not record scroll exposure, autoplay, or image-only viewing. History stays local and private, supports full-text search, reopening entries and clearing history, and uploads no data. Visible rows are loaded as needed to reduce opening delays. Revisit older truncated entries to fill in their full text.
-- **链接净化**：净化剪贴板、分享和应用内跳转中的 X 链接跟踪参数，并支持选择或配置分享域名。<br>
-  **Link cleanup**: Cleans tracking parameters from X links copied, shared, or opened in the app, with selectable and configurable share domains.
+- **链接净化**：移除复制、分享和应用内跳转时 X 链接中的已知跟踪参数，并支持选择或配置分享域名。<br>
+  **Link cleanup**: Removes known tracking parameters from X links copied, shared, or opened in the app, with selectable and configurable share domains.
 - **原图与媒体下载**：图片查看页提供“保存原图”和多图“全部保存”，图片按钮与视频/GIF 下载接管分别控制；XTQ 管理的图片保存使用自定义目录和命名，默认配置保留 X 原生图片保存行为。视频与 GIF 下载优先选择非 HLS 最高码率直链；开启视频接管时，为原生隐藏下载项且有有效下载文件的视频补出入口。<br>
   **Original images and media downloads**: Adds “Save original” and multi-image “Save all” actions, with separate controls for image buttons and video/GIF download takeover. Images saved through XTQ use its custom folders and filenames; default settings retain X's native image saving. Video and GIF downloads prefer the highest-bitrate non-HLS direct variant. With takeover enabled, eligible videos with a supported file gain a download action even when the native menu hides it.
+- **GIF 下载**：XTQ 会将 X 明确标为 GIF 的 MP4 动图自动转为循环播放的 .gif 文件。无法识别来源类型或转换失败时保留原文件。<br>
+  **GIF downloads**: XTQ converts MP4 animations marked as GIFs by X into looping .gif files. It keeps the original file if the source type is unknown or conversion fails.
 - **直播回放下载**：视频下载由 XTQ 接管时，可将已结束的未加密、连续 MPEG-TS 直播回放保存为 `.ts` 文件。<br>
   **Broadcast replay downloads**: When XTQ handles video downloads, saves ended broadcasts with continuous unencrypted MPEG-TS replays as `.ts` files.
 - **原生翻译增强**：复用 X 原生翻译自动处理符合条件的短帖和回复，在自动翻译结果中保留原文；目标语言默认跟随 X，也可明确选择固定语言。空正文会跳过，待处理内容会及时刷新，手动翻译路径保持不变。<br>
   **Native translation enhancements**: Reuses X's native translation flow to automatically translate eligible short posts and replies while preserving the original text; the target follows X by default or can be set explicitly. Empty bodies are skipped and pending work is refreshed promptly; manual translation remains unchanged.
 - **译文复用**：在同次 X 运行中，复用同帖、同正文、同目标语言已完成的自动译文；已完成结果可直接用于重建后的页面。正文或目标语言变化时分别处理，并保留逐帖原文或译文选择。<br>
   **Translation reuse**: During the same X process, completed automatic translations can be reused for the same post, text and target language after page recreation. Changed text or target languages are handled separately, and each post's original or translated text choice is retained.
-- **内容过滤**：隐藏推广内容、推广用户、视频轮播、个人主页关注推荐和横幅；广告帖子过滤覆盖帖子详情中的嵌套模块。<br>
-  **Content filtering**: Hides promoted content, promoted users, video carousels, follow suggestions on profiles, and banners; promoted-post filtering also covers nested modules in post details.
+- **内容过滤**：可隐藏推广内容、推广用户和个人主页关注推荐，关闭帖子内横向轮播并减少页面提示条；广告帖子过滤覆盖帖子详情中的嵌套模块。<br>
+  **Content filtering**: Can hide promoted posts, promoted accounts and profile follow suggestions, disable horizontal media carousels and reduce banners; promoted-post filtering also covers nested modules in post details.
 - **视频播放控制**：可选关闭视频播放结束后自动进入下一个视频；该选项与帖子内横向轮播独立，仍可手动切换，默认关闭。<br>
   **Video playback control**: Optionally stops automatic movement to the next video after playback; this is independent of the in-post horizontal carousel, and videos remain switchable manually. It is off by default.
 - **媒体显示选项**：提供敏感媒体显示和高质量视频选项；高清播放优先选择可用的高码率直连源，不改变 X 画质菜单中的“自动”选项文字。<br>
@@ -84,8 +90,8 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
   **Version warning**: Displays a bold red warning in the version card when XTQ and X versions differ, without disabling features.
 - **社区与更新**：设置内提供项目主页、交流群和发布频道入口。<br>
   **Community and updates**: Settings link to the project, community group and release channel.
-- **问题反馈**：诊断信息包含模块加载状态、卡顿、翻译和下载阶段的耗时及性能统计，帮助定位异常。<br>
-  **Problem reports**: Diagnostics include module loading status, performance statistics, and translation and download-stage timings to help locate issues.
+- **问题反馈**：诊断信息包含模块加载状态、功能触发和处理结果，以及卡顿、翻译和下载耗时，帮助定位异常。<br>
+  **Problem reports**: Diagnostics include module loading status, feature activity and outcomes, and performance statistics for slowdowns, translation and downloads to help locate issues.
 
 - **模块界面语言与版本**：可选择跟随系统、简体中文或 English；设置页同时显示 XTQ 与 X 版本，语言选择会保存。<br>
   **App language and version**: Choose system default, Simplified Chinese or English; Settings shows both XTQ and X versions and retains your language choice.
@@ -94,8 +100,8 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.53.0-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.53.0-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.54.1-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.54.1-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.

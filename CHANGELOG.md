@@ -1,5 +1,19 @@
 # Changelog
 
+## 12.54.1-prod.01（versionCode 88）
+
+- 适配 X 12.54.1-prod.01，恢复浏览历史、自动翻译、媒体下载和广告过滤等功能。<br>
+  Updated XTQ for X 12.54.1-prod.01, restoring browsing history, automatic translation, media downloads and ad filtering.
+- 新增 GIF 自动转换。由 XTQ 下载时，X 明确标为 GIF 的 MP4 动图会自动保存为循环播放的 .gif 文件，无需额外设置。<br>
+  XTQ now automatically converts MP4 animations marked as GIFs by X into looping .gif files. No extra setup is needed.
+- 普通视频和无法确认类型的媒体保留原格式。转换失败时保留 MP4。<br>
+  Regular videos and media of unknown type keep their original format. If conversion fails, XTQ keeps the MP4.
+- 修复退出图库后“保存原图”按钮可能留在其他页面的问题。<br>
+  Fixed an issue where the Save original button could remain on screen after leaving the gallery.
+
+已知问题：复制或分享的 X 链接仍可能带有部分参数。<br>
+Known issue: Some parameters may remain in X links you copy or share.
+
 ## 12.53.0-prod.01（versionCode 87）
 
 - 修复部分 X 12.53 安装包中，侧栏缺少“浏览历史”入口的问题。<br>
