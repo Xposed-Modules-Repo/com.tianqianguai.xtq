@@ -1,5 +1,12 @@
 # Changelog
 
+## 12.54.2-prod.01（versionCode 89）
+
+- 适配 X 12.54.2，恢复浏览历史全文搜索、自动翻译和媒体下载菜单。<br>
+  Updated XTQ for X 12.54.2, restoring full-text history search, automatic translation and the media download menu.
+- 修复切回原文后重新打开帖子时可能再次显示译文的问题。<br>
+  Fixed an issue where a translation could reappear after you chose the original text and reopened the post.
+
 ## 12.54.1-prod.01（versionCode 88）
 
 - 适配 X 12.54.1-prod.01，恢复浏览历史、自动翻译、媒体下载和广告过滤等功能。<br>

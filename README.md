@@ -19,22 +19,18 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.54.1-prod.01`（versionCode 88）。<br>
-Current public release: `12.54.1-prod.01` (versionCode 88).
+当前公开版本：`12.54.2-prod.01`（versionCode 89）。<br>
+Current public release: `12.54.2-prod.01` (versionCode 89).
 
-主要适配版本：X `12.54.1-prod.01`（`312541001`）。<br>
-Primary supported X version: `12.54.1-prod.01` (`312541001`).
+主要适配版本：X `12.54.2-prod.01`（`312542001`）。<br>
+Primary supported X version: `12.54.2-prod.01` (`312542001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.54.1-prod.01，恢复浏览历史、自动翻译、媒体下载和广告过滤等功能。<br>
-  Updated XTQ for X 12.54.1-prod.01, restoring browsing history, automatic translation, media downloads and ad filtering.
-- 新增 GIF 自动转换。由 XTQ 下载时，X 明确标为 GIF 的 MP4 动图会自动保存为循环播放的 .gif 文件，无需额外设置。<br>
-  XTQ now automatically converts MP4 animations marked as GIFs by X into looping .gif files. No extra setup is needed.
-- 普通视频和无法确认类型的媒体保留原格式。转换失败时保留 MP4。<br>
-  Regular videos and media of unknown type keep their original format. If conversion fails, XTQ keeps the MP4.
-- 修复退出图库后“保存原图”按钮可能留在其他页面的问题。<br>
-  Fixed an issue where the Save original button could remain on screen after leaving the gallery.
+- 适配 X 12.54.2，恢复浏览历史全文搜索、自动翻译和媒体下载菜单。<br>
+  Updated XTQ for X 12.54.2, restoring full-text history search, automatic translation and the media download menu.
+- 修复切回原文后重新打开帖子时可能再次显示译文的问题。<br>
+  Fixed an issue where a translation could reappear after you chose the original text and reopened the post.
 
 已知问题：复制或分享的 X 链接仍可能带有部分参数。<br>
 Known issue: Some parameters may remain in X links you copy or share.
@@ -100,8 +96,8 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.54.1-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.54.1-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.54.2-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.54.2-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.
