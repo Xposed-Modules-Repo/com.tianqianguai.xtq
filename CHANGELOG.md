@@ -1,5 +1,20 @@
 # Changelog
 
+## 12.54.3-prod.01（versionCode 90）
+
+- 适配 X 12.54.3-prod.01，改进 X 更新后对翻译、刷新和媒体菜单的自动识别。<br>
+  Updated XTQ for X 12.54.3-prod.01 and improved detection of translation, refresh and media menu components after X updates.
+- 新增“保存 GIF”悬浮按钮，即使右上角没有菜单也能保存动图。<br>
+  Added a floating “Save GIF” button that works even when the top-right menu is missing.
+- 修复长按 GIF 时缺少“保存”或点击后弹出会员提示的问题。<br>
+  Fixed missing Save actions and subscription prompts when saving a GIF with a long press.
+- 开启“优先使用 Re:X”后，仍可通过这两种方式保存 GIF。<br>
+  Both GIF save options remain available with “Prefer Re:X” enabled.
+- 修复部分 GIF 保存后仍是 MP4 的问题。<br>
+  Fixed an issue that left some GIFs as MP4 files.
+- 修复自动翻译有时不按指定语言翻译的问题。<br>
+  Fixed automatic translation sometimes ignoring the selected language.
+
 ## 12.54.2-prod.01（versionCode 89）
 
 - 适配 X 12.54.2，恢复浏览历史全文搜索、自动翻译和媒体下载菜单。<br>

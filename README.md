@@ -19,18 +19,26 @@
 Your Star is my biggest motivation to keep XTQ compatible and up to date. Every Star is incredibly important to me!
 </p>
 
-当前公开版本：`12.54.2-prod.01`（versionCode 89）。<br>
-Current public release: `12.54.2-prod.01` (versionCode 89).
+当前公开版本：`12.54.3-prod.01`（versionCode 90）。<br>
+Current public release: `12.54.3-prod.01` (versionCode 90).
 
-主要适配版本：X `12.54.2-prod.01`（`312542001`）。<br>
-Primary supported X version: `12.54.2-prod.01` (`312542001`).
+主要适配版本：X `12.54.3-prod.01`（`312543001`）。<br>
+Primary supported X version: `12.54.3-prod.01` (`312543001`).
 
 ## 本版更新 / This release
 
-- 适配 X 12.54.2，恢复浏览历史全文搜索、自动翻译和媒体下载菜单。<br>
-  Updated XTQ for X 12.54.2, restoring full-text history search, automatic translation and the media download menu.
-- 修复切回原文后重新打开帖子时可能再次显示译文的问题。<br>
-  Fixed an issue where a translation could reappear after you chose the original text and reopened the post.
+- 适配 X 12.54.3-prod.01，改进 X 更新后对翻译、刷新和媒体菜单的自动识别。<br>
+  Updated XTQ for X 12.54.3-prod.01 and improved detection of translation, refresh and media menu components after X updates.
+- 新增“保存 GIF”悬浮按钮，即使右上角没有菜单也能保存动图。<br>
+  Added a floating “Save GIF” button that works even when the top-right menu is missing.
+- 修复长按 GIF 时缺少“保存”或点击后弹出会员提示的问题。<br>
+  Fixed missing Save actions and subscription prompts when saving a GIF with a long press.
+- 开启“优先使用 Re:X”后，仍可通过这两种方式保存 GIF。<br>
+  Both GIF save options remain available with “Prefer Re:X” enabled.
+- 修复部分 GIF 保存后仍是 MP4 的问题。<br>
+  Fixed an issue that left some GIFs as MP4 files.
+- 修复自动翻译有时不按指定语言翻译的问题。<br>
+  Fixed automatic translation sometimes ignoring the selected language.
 
 已知问题：复制或分享的 X 链接仍可能带有部分参数。<br>
 Known issue: Some parameters may remain in X links you copy or share.
@@ -43,8 +51,8 @@ Known issue: Some parameters may remain in X links you copy or share.
   **Link cleanup**: Removes known tracking parameters from X links copied, shared, or opened in the app, with selectable and configurable share domains.
 - **原图与媒体下载**：图片查看页提供“保存原图”和多图“全部保存”，图片按钮与视频/GIF 下载接管分别控制；XTQ 管理的图片保存使用自定义目录和命名，默认配置保留 X 原生图片保存行为。视频与 GIF 下载优先选择非 HLS 最高码率直链；开启视频接管时，为原生隐藏下载项且有有效下载文件的视频补出入口。<br>
   **Original images and media downloads**: Adds “Save original” and multi-image “Save all” actions, with separate controls for image buttons and video/GIF download takeover. Images saved through XTQ use its custom folders and filenames; default settings retain X's native image saving. Video and GIF downloads prefer the highest-bitrate non-HLS direct variant. With takeover enabled, eligible videos with a supported file gain a download action even when the native menu hides it.
-- **GIF 下载**：XTQ 会将 X 明确标为 GIF 的 MP4 动图自动转为循环播放的 .gif 文件。无法识别来源类型或转换失败时保留原文件。<br>
-  **GIF downloads**: XTQ converts MP4 animations marked as GIFs by X into looping .gif files. It keeps the original file if the source type is unknown or conversion fails.
+- **GIF 下载**：长按动图选择“保存”，或打开动图后点击“保存 GIF”悬浮按钮。XTQ 会将 X 明确标为 GIF 的 MP4 动图自动转为循环播放的 .gif 文件。无法识别来源类型或转换失败时保留原文件。<br>
+  **GIF downloads**: Long-press a GIF and choose “Save”, or open it and tap the floating “Save GIF” button. XTQ converts MP4 animations marked as GIFs by X into looping .gif files. It keeps the original file if the source type is unknown or conversion fails.
 - **直播回放下载**：视频下载由 XTQ 接管时，可将已结束的未加密、连续 MPEG-TS 直播回放保存为 `.ts` 文件。<br>
   **Broadcast replay downloads**: When XTQ handles video downloads, saves ended broadcasts with continuous unencrypted MPEG-TS replays as `.ts` files.
 - **原生翻译增强**：复用 X 原生翻译自动处理符合条件的短帖和回复，在自动翻译结果中保留原文；目标语言默认跟随 X，也可明确选择固定语言。空正文会跳过，待处理内容会及时刷新，手动翻译路径保持不变。<br>
@@ -79,8 +87,8 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
 - **首页直播空间栏**：可选隐藏首页直播与 Spaces 栏，空间功能和其他入口保留，默认关闭。<br>
   **Home live and Spaces bar**: Optionally hides the Home bar while preserving Spaces and other entry points. Off by default.
 
-- **Re:X 共存**：可选“优先使用 Re:X”，默认关闭；让出指定重叠功能并隐藏对应设置，原设置值仍保留。浏览历史、翻译、XTQ 图片保存、最高画质和停止自动连播仍由 XTQ 控制。Re:X 视频下载的目录与命名由 Re:X 配置；此选项不会自动启用 Re:X 或修改其配置。<br>
-  **Re:X coexistence**: Optional “Prefer Re:X” mode is off by default. It yields selected overlapping features and hides their controls while preserving saved values. Browsing history, translation, XTQ image saving, highest-quality playback and stop-auto-advance remain under XTQ control. Re:X manages its own video download folders and filenames; this option does not enable Re:X or modify its configuration.
+- **Re:X 共存**：可选“优先使用 Re:X”，默认关闭；让出指定重叠功能并隐藏对应设置，原设置值仍保留。浏览历史、翻译、XTQ 图片和 GIF 保存、最高画质和停止自动连播仍由 XTQ 控制。Re:X 视频下载的目录与命名由 Re:X 配置；此选项不会自动启用 Re:X 或修改其配置。<br>
+  **Re:X coexistence**: Optional “Prefer Re:X” mode is off by default. It yields selected overlapping features and hides their controls while preserving saved values. Browsing history, translation, XTQ image and GIF saving, highest-quality playback and stop-auto-advance remain under XTQ control. Re:X manages its own video download folders and filenames; this option does not enable Re:X or modify its configuration.
 
 - **版本提醒**：XTQ 与 X 版本不匹配时在现有版本卡片显示红色加粗提示，不禁用功能。<br>
   **Version warning**: Displays a bold red warning in the version card when XTQ and X versions differ, without disabling features.
@@ -96,8 +104,8 @@ To sync the theme for the first time, open X and then XTQ Settings. If the appea
 
 ## 兼容性 / Compatibility
 
-- 本版主要适配 X 12.54.2-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
-  This release targets X 12.54.2-prod.01. See past releases for other compatibility records.
+- 本版主要适配 X 12.54.3-prod.01。其他版本的兼容记录请参阅对应历史 Release。<br>
+  This release targets X 12.54.3-prod.01. See past releases for other compatibility records.
 
 每次 X 更新后，我都需要分析变化、构建候选并进行实机验证。<br>
 After each X update, I analyze changes, build candidates, and test on real devices.
