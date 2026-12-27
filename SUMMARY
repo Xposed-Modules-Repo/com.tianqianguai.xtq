@@ -1,2 +1,2 @@
-XTQ 90 适配 X 12.54.3，新增 GIF 悬浮保存按钮，修复长按保存和部分动图转换问题。
-XTQ 90 supports X 12.54.3, adds a floating Save GIF button and fixes long-press saves and GIF conversion issues.
+XTQ 91 修复 X 12.54.3 评论区滚动卡顿的问题。
+XTQ 91 fixes stuttering when scrolling through replies in X 12.54.3.

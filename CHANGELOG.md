@@ -1,5 +1,10 @@
 # Changelog
 
+## 12.54.3-prod.01（versionCode 91）
+
+- 修复部分设备上滚动帖子评论区时严重卡顿的问题。<br>
+  Fixed severe stuttering on some devices when scrolling through replies.
+
 ## 12.54.3-prod.01（versionCode 90）
 
 - 适配 X 12.54.3-prod.01，改进 X 更新后对翻译、刷新和媒体菜单的自动识别。<br>
