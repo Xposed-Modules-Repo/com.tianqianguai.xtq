@@ -1,5 +1,32 @@
 # Changelog
 
+## 12.54.4-prod.01（versionCode 92）
+
+- 新增「记录刷视频历史」，默认关闭。开启浏览历史和这项设置后，全屏刷到的视频播放约 2 秒才会记入历史，快速划过的不记。<br>
+  Added optional history for videos you swipe to. Enable it alongside browsing history to record videos after about two seconds of full-screen playback. Quick skips don’t count.
+- 新增「刷新后保持阅读位置」，默认关闭。首页更新时尽量留在刚才看到的帖子上，需要看新帖时仍可手动回顶。<br>
+  Added “Keep reading position after refresh”. It’s off by default. Stay on the post you were reading when Home refreshes, and return to the top whenever you like.
+- 新增回复关键词屏蔽。点回复旁的按钮，直接从原文选词或自己输入，选择范围和时长后保存到当前 X 账号的官方屏蔽词库。<br>
+  Mute words directly from a reply. Select part of the original text or enter a phrase, choose where and how long to mute it, then save it to your X account’s muted words.
+- XTQ 可在本机折叠命中的回复。点开查看原因、单独展开这一条，或把作者加入白名单。<br>
+  XTQ can collapse matching replies on your device. See why a reply was hidden, expand just that reply or allow the author.
+- 长按帖子中的普通视频即可选择「保存视频」，也可以继续用播放页菜单下载。<br>
+  Long-press a video in a post to save it, or use the player menu as before.
+- 下载通知新增已下载大小、平均速度和预计剩余时间。直播回放显示已完成的分段，GIF 转换时会单独提示。<br>
+  Download notifications show the amount saved, average speed and time remaining when available. Replays show completed segments, and GIF conversion has its own status.
+- 支持更长的直播回放，改进批量保存图片时的排队和取消处理。<br>
+  Added support for longer broadcast replays and improved queuing and cancellation when saving multiple images.
+- 修复长帖翻译后原文被截短的问题，改善滚动后切换原文与译文的体验。<br>
+  Fixed truncated originals in translated long posts and improved switching between the original and translation after scrolling.
+- 自动翻译遇到 X 限流时会先暂停，再逐步恢复。仍可手动尝试翻译。<br>
+  Automatic translation now pauses and backs off when X limits requests. You can still try translating manually.
+- 设置重新分组，支持中英文搜索，点结果即可展开对应分组并高亮选项。<br>
+  Settings are grouped by task. Search in Chinese or English and tap a result to reveal and highlight it.
+- 统一了各类弹窗的外观，改进设置自动保存、旧配置导入、历史记录更新和评论区滚动。<br>
+  Updated dialogs and improved autosave, importing older settings, history updates and scrolling through replies.
+- 适配 X 12.54.4-prod.01，改善 X 更新后的兼容性。<br>
+  Updated XTQ for X 12.54.4-prod.01 and improved how it handles changes in X.
+
 ## 12.54.3-prod.01（versionCode 91）
 
 - 修复部分设备上滚动帖子评论区时严重卡顿的问题。<br>

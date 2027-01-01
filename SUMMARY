@@ -1,2 +1,2 @@
-XTQ 91 修复 X 12.54.3 评论区滚动卡顿的问题。
-XTQ 91 fixes stuttering when scrolling through replies in X 12.54.3.
+XTQ 92 适配 X 12.54.4，新增刷视频历史、首页阅读位置保留、回复屏蔽词、长按保存视频和设置搜索。
+XTQ 92 for X 12.54.4 adds swipe history, reading position, reply muting, long-press video saving and settings search.
